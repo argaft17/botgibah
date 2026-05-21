@@ -1,0 +1,107 @@
+{
+  "user_quota": [
+    {
+      "user_id": "test_user",
+      "date": "2026-05-21",
+      "used_count": 0,
+      "last_message_at": null
+    },
+    {
+      "user_id": "466890001532190721",
+      "date": "2026-05-21",
+      "used_count": 0,
+      "last_message_at": null
+    }
+  ],
+  "blacklist": [],
+  "message_logs": [
+    {
+      "message_id": "MSG-MPF7XPK5XY9",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Pujian",
+      "message": "abangnya ganteng banget",
+      "status": "delivered",
+      "sent_at": "2026-05-21T08:18:14.013Z"
+    },
+    {
+      "message_id": "MSG-MPF9HCHF9XY",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Saran",
+      "message": "Sebaiknya jangan gegabah",
+      "status": "delivered",
+      "sent_at": "2026-05-21T09:01:27.798Z"
+    },
+    {
+      "message_id": "MSG-MPF9LDIBRFN",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Pujian",
+      "message": "kamu baik banget",
+      "status": "delivered",
+      "sent_at": "2026-05-21T09:04:35.682Z"
+    },
+    {
+      "message_id": "MSG-MPFB6UX06JN",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Pujian",
+      "message": "cuaak",
+      "status": "delivered",
+      "sent_at": "2026-05-21T09:49:17.624Z"
+    },
+    {
+      "message_id": "MSG-MPFCIM75IH3",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Saran",
+      "message": "jangan terlalu sombong",
+      "status": "delivered",
+      "sent_at": "2026-05-21T10:26:25.849Z"
+    },
+    {
+      "message_id": "MSG-MPFCXE47JC4",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Kritik",
+      "message": "jangan sombong ya",
+      "status": "delivered",
+      "sent_at": "2026-05-21T10:37:55.138Z"
+    },
+    {
+      "message_id": "MSG-MPFD07S6BFR",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "466890001532190721",
+      "target_username": "kodoketawa",
+      "category": "Pujian",
+      "message": "ganteng banget",
+      "status": "delivered",
+      "sent_at": "2026-05-21T10:40:07.247Z"
+    },
+    {
+      "message_id": "MSG-MPFENK20VBT",
+      "sender_id": "466890001532190721",
+      "sender_username": "kodoketawa",
+      "target_id": "317200509427646474",
+      "target_username": "asepgg",
+      "category": "Pujian",
+      "message": "Kamu tampan dan pemberani",
+      "status": "delivered",
+      "sent_at": "2026-05-21T11:26:16.456Z"
+    }
+  ]
+}

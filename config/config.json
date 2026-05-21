@@ -1,0 +1,16 @@
+{
+  "MAX_DAILY_QUOTA": 2,
+  "COOLDOWN_MINUTES": 5,
+  "MAX_MESSAGE_LENGTH": 300,
+  "CATEGORIES": [
+    { "label": "💡 Kritik", "value": "kritik", "emoji": "💡" },
+    { "label": "💬 Saran", "value": "saran", "emoji": "💬" },
+    { "label": "🌟 Pujian", "value": "pujian", "emoji": "🌟" },
+    { "label": "🎉 Apresiasi", "value": "apresiasi", "emoji": "🎉" }
+  ],
+  "TOXIC_WORDS": [
+    "anjing", "babi", "bangsat", "kontol", "memek", "ngentot", "bajingan",
+    "keparat", "goblok", "idiot", "tolol", "bodoh", "tai", "brengsek",
+    "fuck", "shit", "ass", "bitch", "damn", "hell"
+  ]
+}

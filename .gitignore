@@ -1,0 +1,4 @@
+node_modules/
+.env
+database/quota.sqlite
+resolute-might-497003-u2-a18f96533258.json
